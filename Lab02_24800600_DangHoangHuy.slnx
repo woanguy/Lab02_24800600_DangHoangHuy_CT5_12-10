@@ -1,0 +1,5 @@
+<Solution>
+  <Project Path="BAI001_ThongTinCaNhan/BAI001_ThongTinCaNhan.csproj" />
+  <Project Path="BAI003_QuanLySinhVien/BAI003_QuanLySinhVien.csproj" Id="529e3a9b-3ab9-4ed4-acd0-a28d3ad954ca" />
+  <Project Path="MayTinh4PhepTinh/BAI002_MayTinh4PhepTinh.csproj" />
+</Solution>
